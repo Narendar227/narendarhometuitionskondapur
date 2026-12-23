@@ -1,9 +1,7 @@
-export const PHONE = '7997930423'
-export const PHONE_DISPLAY = '+91 79979 30423'
-export const PHONE_TEL = 'tel:+917997930423'
-export const WHATSAPP =
-  'https://wa.me/917997930423?text=Hi%20Narendar%20Home%20Tuitions%2C%20I%20would%20like%20to%20book%20a%20free%20demo%20class.'
-export const WHATSAPP_NUMBER = '917997930423'
+export const PHONE = '6304079622'
+export const PHONE_DISPLAY = '+91 63040 79622'
+export const WHATSAPP = 'https://wa.me/916304079622'
+export const WHATSAPP_NUMBER = '916304079622'
 export const WHATSAPP_COMMUNITY = 'https://chat.whatsapp.com/F1W7cIusjQpC10HnAtzdm0'
 export const BUSINESS_NAME = 'Narendar Home Tuitions'
 export const LOCATION = 'Kondapur'

@@ -76,7 +76,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#053067',
+  themeColor: '#06285f',
   width: 'device-width',
   initialScale: 1,
 }
@@ -88,7 +88,7 @@ const jsonLd = {
   name: 'Narendar Home Tuitions',
   image: `${siteUrl}/images/narendar-logo.png`,
   url: siteUrl,
-  telephone: '+91-6302267422',
+  telephone: '+91-6304079622',
   slogan: 'Learn Today, Lead Tomorrow',
   description:
     'Home tuition enquiries for families in Kondapur, Hyderabad, including nearby west Hyderabad localities.',

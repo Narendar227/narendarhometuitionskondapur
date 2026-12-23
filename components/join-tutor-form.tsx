@@ -1,7 +1,7 @@
 'use client'
 
 import { Button } from '@/components/ui/button'
-import { WHATSAPP_COMMUNITY, WHATSAPP_NUMBER } from '@/lib/site'
+import { WHATSAPP_NUMBER } from '@/lib/site'
 import { CheckCircle2, MessageCircle, Send } from 'lucide-react'
 import Link from 'next/link'
 import { useState, type FormEvent } from 'react'
@@ -34,7 +34,6 @@ const FIELD_LABELS: Record<string, string> = {
   fullName: 'Full Name',
   mobile: 'Mobile Number',
   whatsapp: 'WhatsApp Number',
-  email: 'Email',
   gender: 'Gender',
   qualification: 'Qualification',
   experience: 'Experience',
@@ -93,29 +92,6 @@ export function JoinTutorForm() {
       onSubmit={handleSubmit}
       className="rounded-3xl border border-border bg-card p-6 shadow-sm sm:p-8"
     >
-      <div className="mb-6 flex flex-col gap-3 rounded-2xl border border-border bg-secondary/50 p-5 sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex items-start gap-3">
-          <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
-            <MessageCircle className="size-5" />
-          </span>
-          <div>
-            <p className="text-sm font-semibold text-foreground">Join our WhatsApp community</p>
-            <p className="text-xs leading-relaxed text-muted-foreground">
-              Follow this link to join and get the latest tuition updates and openings.
-            </p>
-          </div>
-        </div>
-        <Button
-          render={
-            <a href={WHATSAPP_COMMUNITY} target="_blank" rel="noopener noreferrer" />
-          }
-          className="h-11 shrink-0 gap-2 rounded-full px-6 text-sm font-semibold"
-        >
-          <MessageCircle className="size-4" />
-          Join Community
-        </Button>
-      </div>
-
       <div className="grid gap-5 sm:grid-cols-2">
         <Field label="Full Name" htmlFor="fullName">
           <input id="fullName" name="fullName" required placeholder="Your full name" className={fieldClass} />
@@ -125,9 +101,6 @@ export function JoinTutorForm() {
         </Field>
         <Field label="WhatsApp Number" htmlFor="whatsapp">
           <input id="whatsapp" name="whatsapp" type="tel" required placeholder="10-digit WhatsApp number" className={fieldClass} />
-        </Field>
-        <Field label="Email" htmlFor="email">
-          <input id="email" name="email" type="email" required placeholder="you@example.com" className={fieldClass} />
         </Field>
         <Field label="Gender" htmlFor="gender">
           <select id="gender" name="gender" required defaultValue="" className={fieldClass}>

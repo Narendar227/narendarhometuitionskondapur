@@ -1,7 +1,7 @@
 import { Reveal } from '@/components/reveal'
 import { Button } from '@/components/ui/button'
-import { PHONE_DISPLAY, PHONE_TEL, WHATSAPP } from '@/lib/site'
-import { MessageCircle, Phone } from 'lucide-react'
+import { WHATSAPP } from '@/lib/site'
+import { MessageCircle } from 'lucide-react'
 
 export function CtaBand() {
   return (
@@ -25,14 +25,6 @@ export function CtaBand() {
                 Book a parent enquiry today and see the difference a dedicated home tutor can make.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <Button
-                  render={<a href={PHONE_TEL} />}
-                  size="lg"
-                  className="h-12 gap-2 rounded-full bg-accent px-7 text-base font-semibold text-accent-foreground hover:bg-accent/90"
-                >
-                  <Phone className="size-5" />
-                  Call {PHONE_DISPLAY}
-                </Button>
                 <Button
                   render={<a href={WHATSAPP} target="_blank" rel="noopener noreferrer" />}
                   size="lg"

@@ -3,10 +3,9 @@
 import { useEffect, useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { GraduationCap, Menu, Phone, UserPlus, X } from 'lucide-react'
+import { GraduationCap, Menu, UserPlus, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
-import { PHONE_TEL } from './site-data'
 
 const NAV_LINKS = [
   { label: 'Home', href: '/' },
@@ -51,8 +50,8 @@ export function Navbar() {
           <Image
             src="/images/narendar-logo.png"
             alt="Narendar Home Tuitions"
-            width={140}
-            height={140}
+            width={1536}
+            height={1024}
             className="h-14 w-auto lg:h-16"
             priority
           />
@@ -72,14 +71,6 @@ export function Navbar() {
         </ul>
 
         <div className="hidden items-center gap-2 lg:flex">
-          <Button
-            render={<a href={PHONE_TEL} />}
-            variant="outline"
-            className="h-11 gap-2 rounded-full border-brand/25 bg-background px-4 text-sm font-semibold text-brand hover:bg-secondary"
-          >
-            <Phone className="size-4" />
-            Call
-          </Button>
           <Button
             render={<Link href="/join-tutor" />}
             variant="outline"
@@ -129,15 +120,6 @@ export function Navbar() {
           ))}
         </ul>
         <div className="mt-3 flex flex-col gap-2">
-          <Button
-            render={<a href={PHONE_TEL} />}
-            onClick={() => setOpen(false)}
-            variant="outline"
-            className="h-12 w-full gap-2 rounded-full border-brand/25 bg-background text-base font-semibold text-brand hover:bg-secondary"
-          >
-            <Phone className="size-4" />
-            Call
-          </Button>
           <Button
             render={<Link href="/join-parent" />}
             onClick={() => setOpen(false)}

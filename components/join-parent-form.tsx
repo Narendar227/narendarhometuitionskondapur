@@ -57,7 +57,6 @@ export function JoinParentForm() {
       `*Locality:* ${get('locality')}`,
       `*Home Address:* ${get('address')}`,
       `*Preferred Tuition Time:* ${get('time')}`,
-      `*Budget:* ${get('budget')}`,
       `*Additional Requirements:* ${get('notes')}`,
     ].join('\n')
 
@@ -146,9 +145,6 @@ export function JoinParentForm() {
         </Field>
         <Field label="Preferred Tuition Time" htmlFor="time">
           <input id="time" name="time" required placeholder="e.g. Weekdays 5–7 PM" className={fieldClass} />
-        </Field>
-        <Field label="Budget" htmlFor="budget" optional>
-          <input id="budget" name="budget" placeholder="e.g. ₹3000 – ₹5000 / month" className={fieldClass} />
         </Field>
         <Field label="Additional Requirements" htmlFor="notes" optional full>
           <textarea id="notes" name="notes" rows={3} placeholder="Anything else we should know?" className={`${fieldClass} resize-none`} />
